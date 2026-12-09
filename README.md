@@ -1,37 +1,46 @@
-# ⚡ Hi, I'm Muhammad Adil Khan!
+<div align="center">
 
-I am a **Computer Science Student** specializing in the intersection of software, hardware, and mathematics. I am passionate about engineering intelligent systems, developing offensive/defensive security tools, and securing digital infrastructures.
+<img src="./assets/banner.svg" alt="Muhammad Adil Khan Banner" width="100%" />
 
----
+<br/>
 
-### 🚀 About Me
+[![Portfolio](https://shields.io)](https://github.io)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Facebook](https://shields.io)](https://facebook.com)
+[![GitHub](https://shields.io)](https://github.com)
 
-- 🧠 **Core Interests:** Robotics, Cyber Security, and Mathematical Computing.
-- 🛠️ **Current Focus:** Building automated security scanners and monitoring systems.
-- 📁 **Featured Projects:** Check out my work on **[Security_Project](https://github.com)** and **[AetherJaw_Scanner](https://github.com)**.
-- 🌐 **Portfolio:** Explore my full portfolio site at **[adilkhan19.github.io/Portfolio/](https://adilkhan19.github.io/Portfolio/)**.
+</div>
 
----
+<br/>
 
-### 🎓 Certifications & Cyber Security Achievements
+<img src="./assets/terminal.svg" alt="Terminal Overview" width="100%" />
 
-* 🏅 **Cisco Networking Academy**
-  * **Credential:** Introduction to Cybersecurity
-  * 🔑 [Verify on Credly Platform](https://credly.com)
+<br/>
 
-* 🟩 **Hack The Box Academy**
-  * **Module:** Introduction to Information Security
-  * 🔑 [Verify Achievement Profile](https://hackthebox.com)
+<img src="./assets/arsenal.svg" alt="Core Domains" width="100%" />
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### `01 // FEATURED SECURITY PROJECTS`
 
-* 💻 **Programming Languages:** `Python` | `C++` | `C`
-* 🔧 **Tools & Platforms:** `Git` | `GitHub` | `Linux` (Ubuntu/Debian)
+| Repository | Domain | Description |
+| :--- | :--- | :--- |
+| **[`AetherJaw_Scanner`](https://github.com)** | Reconnaissance | Automated network & vulnerability scanning utility |
+| **[`Security_Project`](https://github.com)** | Cyber Defense | Security tooling and infrastructure defense implementation |
+| **[`Vanos-Network-Analyzer`](https://github.com)** | DAA & SecOps | Graph-based network vulnerability scanner & cyber defense analyzer *(in active development)* |
 
 ---
 
-### 📈 GitHub Repositories & Activity
-* 🛠️ **Active Repositories:** [Security_Project](https://github.com) & [AetherJaw_Scanner](https://github.com)
-* 📊 *Metrics cards are hidden due to local proxy rendering issues, keeping your layout clean and fully readable.*
+### `02 // CERTIFICATIONS & VERIFIED TRAINING`
+
+* **Cisco Networking Academy** — *Introduction to Cybersecurity* → [Verify Credential on Credly](https://credly.com)
+* **Hack The Box Academy** — *Introduction to Information Security* → [View Academy Profile](https://hackthebox.com)
+
+---
+
+### `03 // TECH STACK`
+
+```text
+LANGUAGES   ::  Python  |  C++  |  C  |  TypeScript
+PLATFORMS   ::  Linux (Ubuntu / Debian)  |  Git  |  GitHub
+DOMAINS     ::  Network Scanning  |  Cyber Defense  |  Robotics  |  Mathematical Computing
