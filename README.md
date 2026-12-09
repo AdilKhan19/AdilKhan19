@@ -5,9 +5,9 @@
 <br/>
 
 <a href="https://adilkhan19.github.io/Portfolio/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" /></a>&nbsp;
-<a href="https://linkedin.com"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
-<a href="https://facebook.com"><img src="./assets/btn-facebook.svg" alt="Facebook" /></a>&nbsp;
-<a href="https://github.com"><img src="./assets/btn-github.svg" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/adil-khan-214199335"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+<a href="https://facebook.comprofile.php?id=100056371757509"><img src="./assets/btn-facebook.svg" alt="Facebook" /></a>&nbsp;
+<a href="https://github.comAdilKhan19"><img src="./assets/btn-github.svg" alt="GitHub" /></a>
 
 </div>
 
@@ -25,18 +25,17 @@
 
 | Repository | Domain | Description |
 | :--- | :--- | :--- |
-| **[`AetherJaw_Scanner`](https://github.com)** | Reconnaissance | Automated network & vulnerability scanning utility |
-| **[`Security_Project`](https://github.com)** | Cyber Defense | Security tooling and infrastructure defense implementation |
-| **[`Vanos-Network-Analyzer`](https://github.com)** | DAA & SecOps | Graph-based network vulnerability scanner & cyber defense analyzer *(in active development)* |
+| **[`AetherJaw_Scanner`](https://github.comAdilKhan19/AetherJaw_Scanner)** | Reconnaissance | Automated network & vulnerability scanning utility |
+| **[`Security_Project`](https://github.comAdilKhan19/Security_Project)** | Cyber Defense | Security tooling and infrastructure defense implementation |
+| **[`Vanos-Network-Analyzer`](https://github.comAdilKhan19/Vanos-Network-Analyzer)** | DAA & SecOps | Graph-based network vulnerability scanner & cyber defense analyzer *(in active development)* |
 
 ---
 
 ### `02 // CERTIFICATIONS & VERIFIED TRAINING`
 
-* **Cisco Networking Academy** â€” *Introduction to Cybersecurity* â†’ [Verify Credential on Credly](https://www.credly.com/badges/01c85f97-3d5a-4568-80a4-8694046ff5a1/public_url)
-* **Hack The Box Academy** â€” *Introduction to Information Security* â†’ [View Academy Profile](https://hackthebox.com)
+* **Cisco Networking Academy** — *Introduction to Cybersecurity* → [Verify Credential on Credly](https://credly.com01c85f97-3d5a-4568-80a4-8694046ff5a1/public_url)
+* **Hack The Box Academy** — *Introduction to Information Security* → [View Academy Profile](https://hackthebox.com)
 
 ---
 
 <img src="./assets/stack.svg" alt="Tech Stack & Domains" width="100%" />
-
