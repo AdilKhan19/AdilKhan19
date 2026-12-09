@@ -1,10 +1,10 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="./assets/banner.svg" alt="Muhammad Adil Khan Banner" width="100%" />
 
 <br/>
 
-<a href="https://github.io"><img src="./assets/btn-portfolio.svg" alt="Portfolio" /></a>&nbsp;
+<a href="https://adilkhan19.github.io/Portfolio/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" /></a>&nbsp;
 <a href="https://linkedin.com"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
 <a href="https://facebook.com"><img src="./assets/btn-facebook.svg" alt="Facebook" /></a>&nbsp;
 <a href="https://github.com"><img src="./assets/btn-github.svg" alt="GitHub" /></a>
@@ -33,9 +33,10 @@
 
 ### `02 // CERTIFICATIONS & VERIFIED TRAINING`
 
-* **Cisco Networking Academy** — *Introduction to Cybersecurity* → [Verify Credential on Credly](https://www.credly.com/badges/01c85f97-3d5a-4568-80a4-8694046ff5a1/public_url)
-* **Hack The Box Academy** — *Introduction to Information Security* → [View Academy Profile](https://hackthebox.com)
+* **Cisco Networking Academy** â€” *Introduction to Cybersecurity* â†’ [Verify Credential on Credly](https://www.credly.com/badges/01c85f97-3d5a-4568-80a4-8694046ff5a1/public_url)
+* **Hack The Box Academy** â€” *Introduction to Information Security* â†’ [View Academy Profile](https://hackthebox.com)
 
 ---
 
 <img src="./assets/stack.svg" alt="Tech Stack & Domains" width="100%" />
+
