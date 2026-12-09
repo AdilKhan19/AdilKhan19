@@ -4,10 +4,10 @@
 
 <br/>
 
-[![Portfolio](https://shields.io)](https://github.io)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Facebook](https://shields.io)](https://facebook.com)
-[![GitHub](https://shields.io)](https://github.com)
+<a href="https://github.io"><img src="./assets/btn-portfolio.svg" alt="Portfolio" /></a>&nbsp;
+<a href="https://linkedin.com"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+<a href="https://facebook.com"><img src="./assets/btn-facebook.svg" alt="Facebook" /></a>&nbsp;
+<a href="https://github.com"><img src="./assets/btn-github.svg" alt="GitHub" /></a>
 
 </div>
 
@@ -33,14 +33,9 @@
 
 ### `02 // CERTIFICATIONS & VERIFIED TRAINING`
 
-* **Cisco Networking Academy** — *Introduction to Cybersecurity* → [Verify Credential on Credly](https://credly.com)
+* **Cisco Networking Academy** — *Introduction to Cybersecurity* → [Verify Credential on Credly](https://www.credly.com/badges/01c85f97-3d5a-4568-80a4-8694046ff5a1/public_url)
 * **Hack The Box Academy** — *Introduction to Information Security* → [View Academy Profile](https://hackthebox.com)
 
 ---
 
-### `03 // TECH STACK`
-
-```text
-LANGUAGES   ::  Python  |  C++  |  C  |  TypeScript
-PLATFORMS   ::  Linux (Ubuntu / Debian)  |  Git  |  GitHub
-DOMAINS     ::  Network Scanning  |  Cyber Defense  |  Robotics  |  Mathematical Computing
+<img src="./assets/stack.svg" alt="Tech Stack & Domains" width="100%" />
